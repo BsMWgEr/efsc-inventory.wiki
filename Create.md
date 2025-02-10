@@ -1,1 +1,1 @@
-The create class
+[[Classes]]
