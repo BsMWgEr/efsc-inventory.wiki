@@ -1,1 +1,1 @@
-[← Back to Parent Page](../)
+[← Back to Parent Page](../wiki)
