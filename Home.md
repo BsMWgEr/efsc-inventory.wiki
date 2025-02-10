@@ -1,3 +1,5 @@
 Welcome to the efsc-inventory wiki!
-[[Home/Classes]]
-[[Home/Classes/Create]]
+
+- [[Home/Classes]]
+
+- [[Home/Classes/Create]]
