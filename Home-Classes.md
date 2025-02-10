@@ -1,1 +1,1 @@
-[← Back to Parent Page](../Home)
+[← Back to Parent Page](../)
