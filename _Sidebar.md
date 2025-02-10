@@ -1,3 +1,2 @@
 - [[Home]]
 - [[Classes]]
- - [[Classes/Create]]
