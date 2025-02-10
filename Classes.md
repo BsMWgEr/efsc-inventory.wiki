@@ -1,1 +1,1 @@
-Information about classes go here
+[[Classes/Create]]
